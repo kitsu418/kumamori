@@ -1,0 +1,37 @@
+{
+  "dbPath": "data/cardbear.db",
+  "fetchIntervalMinutes": 60,
+  "retentionDays": 180,
+  "cardbearApiUrl": "https://www.cardbear.com/api/json.php",
+  "requestTimeoutMs": 20000,
+  "allowedUserIds": [],
+  "rules": {
+    "skipFirstRunNotify": true,
+    "jumpFromPrevious": {
+      "enabled": true,
+      "minJumpPct": 3.0,
+      "minDiscountPct": 3.0
+    },
+    "jumpFromAverage": {
+      "enabled": true,
+      "lookbackDays": 7,
+      "minSamples": 6,
+      "minAboveAvgPct": 3.0,
+      "minDiscountPct": 3.0
+    },
+    "newHigh": {
+      "enabled": true,
+      "lookbackDays": 30,
+      "minSamples": 24,
+      "minBeatByPct": 0.5,
+      "minDiscountPct": 5.0
+    },
+    "fixedThreshold": {
+      "enabled": false,
+      "minDiscountPct": 25.0
+    },
+    "cooldownHours": 12,
+    "reAlertIncreasePct": 2.0,
+    "maxAlertsPerRun": 25
+  }
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=CardBear Gift Card Discount Monitor (Discord Bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/rocky/gc-monitor
+ExecStart=/usr/bin/node --no-warnings=ExperimentalWarning /home/rocky/gc-monitor/src/bot.js
+Restart=always
+RestartSec=10
+Environment=NODE_ENV=production
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

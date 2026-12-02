@@ -1,0 +1,20 @@
+{
+  "name": "gc-monitor",
+  "version": "1.0.0",
+  "description": "Hourly CardBear gift card discount monitor with Discord Bot notifications and interactive blacklist management",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning src/bot.js",
+    "cli": "node --no-warnings=ExperimentalWarning src/cli.js",
+    "fetch": "node --no-warnings=ExperimentalWarning src/cli.js fetch",
+    "test": "node --no-warnings=ExperimentalWarning --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  }
+}
